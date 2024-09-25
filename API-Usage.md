@@ -11,20 +11,6 @@ import fenstim
 Fenster = object
 ```
 
-## **type** Draw
-
-
-```nim
-Draw = object
-```
-
-## **type** Point
-
-
-```nim
-Point = tuple[x, y: int]
-```
-
 ## **proc** init
 
 
@@ -37,20 +23,6 @@ proc init(_: type Fenster; title: string; width: int; height: int; fps: int = 60
 
 ```nim
 proc loop(self: var Fenster): bool {forbids: [].}
-```
-
-## **proc** sleep
-
-
-```nim
-proc sleep(ms: int) {forbids: [].}
-```
-
-## **proc** time
-
-
-```nim
-proc time(): int64 {forbids: [].}
 ```
 
 ## **proc** `[]`
@@ -114,26 +86,4 @@ proc targetFps(self: Fenster): int {forbids: [].}
 
 ```nim
 proc targetFps=(self: var Fenster; fps: int) {forbids: [].}
-```
-
-## **proc** line
-
-
-```nim
-proc line(self: Draw; startPos, endPos: tuple[x, y: int]; color: SomeInteger;
- thickness: int = 1): seq[Point]
-```
-
-## **proc** paint
-
-
-```nim
-proc paint(self: Draw; points: seq[Point]; color: SomeInteger)
-```
-
-## **proc** draw
-
-
-```nim
-proc draw(self: var Fenster): Draw {forbids: [].}
 ```
